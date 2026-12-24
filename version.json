@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.1.0/HisabDarpan.apk",
-  "notes": "Product key activation, HisabDarpan by Satish branding, sync progress bar, tez sync, landscape support."
+  "version": "1.2.0",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.0/HisabDarpan.apk",
+  "notes": "Draft vouchers, offline accounts without Tally, company login, sync keeps all companies, English UI."
 }
