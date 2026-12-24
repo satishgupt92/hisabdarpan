@@ -1,5 +1,5 @@
 {
-  "version": "1.2.4",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.4/HisabDarpan.apk",
-  "notes": "Full amounts in reports, no cut-off values. Ref No. column only where needed."
+  "version": "1.2.5",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.5/HisabDarpan.apk",
+  "notes": "Portrait A4 reports like PC Tally, full Ref No., safe print margins."
 }
