@@ -1,5 +1,5 @@
 {
-  "version": "1.2.2",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.2/HisabDarpan.apk",
-  "notes": "Fixed TallyPrime closing during sync. Company login ID is typed manually. Sync is safer."
+  "version": "1.2.3",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.3/HisabDarpan.apk",
+  "notes": "Privacy information completed in About and Setup."
 }
