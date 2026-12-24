@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.0/HisabDarpan.apk",
-  "notes": "Draft vouchers, offline accounts without Tally, company login, sync keeps all companies, English UI."
+  "version": "1.2.1",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.2.1/HisabDarpan.apk",
+  "notes": "All app text now in English, including sync progress and update messages."
 }
