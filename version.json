@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.6.2/HisabDarpan.apk",
-  "notes": "Update check fixed."
+  "version": "1.7.0",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.0/HisabDarpan.apk",
+  "notes": "Clean Tally-style menu: Display More Reports, Account Books and Statement of Accounts open as their own screens. Sync fixed: requests sent one by one, auto-retry, GSTIN and address sync properly. Invoice, ledger and payment reminder formats unchanged."
 }
