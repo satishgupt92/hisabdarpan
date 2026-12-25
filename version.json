@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.0/HisabDarpan.apk",
-  "notes": "Clean Tally-style menu: Display More Reports, Account Books and Statement of Accounts open as their own screens. Sync fixed: requests sent one by one, auto-retry, GSTIN and address sync properly. Invoice, ledger and payment reminder formats unchanged."
+  "version": "1.7.1",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.1/HisabDarpan.apk",
+  "notes": "Sync progress bar always stays visible during sync with percent, steps done and remaining, current step and estimated time. Hiding it leaves a small sync bar at the bottom; tap it to see full progress again."
 }
