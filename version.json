@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.1/HisabDarpan.apk",
-  "notes": "Sync progress bar always stays visible during sync with percent, steps done and remaining, current step and estimated time. Hiding it leaves a small sync bar at the bottom; tap it to see full progress again."
+  "version": "1.7.2",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.2/HisabDarpan.apk",
+  "notes": "Sync fixed: no more hanging on Connecting, clear timeout message, Cancel Sync button, faster app screens. App name is now Hisab Darpan."
 }
