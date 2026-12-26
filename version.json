@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.2/HisabDarpan.apk",
-  "notes": "Sync fixed: no more hanging on Connecting, clear timeout message, Cancel Sync button, faster app screens. App name is now Hisab Darpan."
+  "version": "1.7.3",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.3/HisabDarpan.apk",
+  "notes": "Balance Sheet and Profit & Loss now have a Detailed button like Alt+F1 in Tally. Tap it to open all groups and ledgers. Tap a group to see its ledgers, tap a ledger to see its entries. Tax Invoice preview and PDF now show full address, GSTIN and State of company and party, for both buyer and supplier. Tax lines in invoice show as Output/Input CGST, SGST and IGST with rate and amount, exactly like Tally."
 }
