@@ -1,5 +1,5 @@
 {
-  "version": "1.7.4",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.4/HisabDarpan.apk",
-  "notes": "Fixed company address and GSTIN not showing in invoice. Sync now brings address, GSTIN and state properly from Tally. Update the app and tap Sync once, then open the invoice."
+  "version": "1.7.5",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.5/HisabDarpan.apk",
+  "notes": "Tax Invoice fixed: company address, GSTIN and state now show in invoice preview and PDF. Output/Input CGST, SGST and IGST lines show on one line with rate and amount, nothing cut or overlapped. Update the app and tap Sync once."
 }
