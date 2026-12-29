@@ -1,5 +1,7 @@
 {
-  "version": "1.7.5",
-  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.7.5/HisabDarpan.apk",
-  "notes": "Tax Invoice fixed: company address, GSTIN and state now show in invoice preview and PDF. Output/Input CGST, SGST and IGST lines show on one line with rate and amount, nothing cut or overlapped. Update the app and tap Sync once."
+  "version": "1.10.3",
+  "apkUrl": "https://github.com/satishgupt92/hisabdarpan/releases/download/v1.10.3/HisabDarpan.apk",
+  "helperVersion": "1.1",
+  "helperUrl": "https://github.com/satishgupt92/hisabdarpan/releases/latest/download/HisabDarpan-Backup-Helper.zip",
+  "notes": "What's New\n- Stock Summary shows quantity totals group-wise and overall, and the list no longer cuts off at the bottom.\n- Item-wise Sales, Purchase, Debit Note and Credit Note bills with Accounts and Inventory options and automatic GST.\n- Detailed option in Profit and Loss and Balance Sheet print preview, with a % of Sales option in Profit and Loss.\n- Profit and Loss in Tally format. Reports now follow the selected period dates.\n- Manual stock ledger companies show ledger stock in Profit and Loss and Balance Sheet. Inventory value stays in Stock Summary.\n- Optional and Cancelled vouchers have their own section and stay out of the books.\n- Company Backup: one compressed zip per company on the phone, manual by default, with an Auto Backup with Sync option. Backup progress shows during Sync.\n- PC Backup Helper can be downloaded from inside the app and runs in the background on the PC.\n- Faster sync for large companies, compressed data on the phone, and the phone back button works like Esc."
 }
